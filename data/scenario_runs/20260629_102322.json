@@ -1,0 +1,83 @@
+{
+  "run_id": "20260629_102322",
+  "generated_at": "2026-06-29T10:23:22",
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "pass_rate": 100.0,
+    "event_count": 0,
+    "global_min_distance_m": null,
+    "median_min_distance_m": null
+  },
+  "results": [
+    {
+      "scenario_id": "IND-00-01",
+      "status": "pass",
+      "recording_id": 0,
+      "frame_range": [
+        60,
+        185
+      ],
+      "ego_track_id": 4,
+      "participant_count": 1,
+      "min_distance_m": null,
+      "min_ttc_s": null,
+      "max_speed_mps": 0.0,
+      "max_abs_accel_mps2": 0.0,
+      "event_count": 0,
+      "events": []
+    },
+    {
+      "scenario_id": "IND-00-02",
+      "status": "pass",
+      "recording_id": 0,
+      "frame_range": [
+        60,
+        185
+      ],
+      "ego_track_id": 5,
+      "participant_count": 1,
+      "min_distance_m": null,
+      "min_ttc_s": null,
+      "max_speed_mps": 0.0,
+      "max_abs_accel_mps2": 0.0,
+      "event_count": 0,
+      "events": []
+    },
+    {
+      "scenario_id": "IND-01-01",
+      "status": "pass",
+      "recording_id": 1,
+      "frame_range": [
+        60,
+        185
+      ],
+      "ego_track_id": 4,
+      "participant_count": 1,
+      "min_distance_m": null,
+      "min_ttc_s": null,
+      "max_speed_mps": 0.0,
+      "max_abs_accel_mps2": 0.0,
+      "event_count": 0,
+      "events": []
+    },
+    {
+      "scenario_id": "IND-01-02",
+      "status": "pass",
+      "recording_id": 1,
+      "frame_range": [
+        60,
+        185
+      ],
+      "ego_track_id": 5,
+      "participant_count": 1,
+      "min_distance_m": null,
+      "min_ttc_s": null,
+      "max_speed_mps": 0.0,
+      "max_abs_accel_mps2": 0.0,
+      "event_count": 0,
+      "events": []
+    }
+  ]
+}

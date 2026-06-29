@@ -1,0 +1,5 @@
+scenario_id,status,recording_id,start_frame,end_frame,ego_track_id,participant_count,min_distance_m,min_ttc_s,max_speed_mps,max_abs_accel_mps2,event_count
+IND-00-01,pass,0,60,185,4,1,,,0.0,0.0,0
+IND-00-02,pass,0,60,185,5,1,,,0.0,0.0,0
+IND-01-01,pass,1,60,185,4,1,,,0.0,0.0,0
+IND-01-02,pass,1,60,185,5,1,,,0.0,0.0,0

@@ -1,0 +1,4607 @@
+{
+  "run_id": "20260629_104002",
+  "generated_at": "2026-06-29T10:40:12",
+  "summary": {
+    "total": 9,
+    "passed": 0,
+    "failed": 9,
+    "pass_rate": 0.0,
+    "event_count": 443,
+    "global_min_distance_m": 3.14,
+    "median_min_distance_m": 3.8
+  },
+  "results": [
+    {
+      "scenario_id": "IND-00-01",
+      "status": "fail",
+      "recording_id": 0,
+      "frame_range": [
+        3936,
+        4061
+      ],
+      "ego_track_id": 56,
+      "participant_count": 8,
+      "min_distance_m": 4.48,
+      "min_ttc_s": 0.36,
+      "max_speed_mps": 13.73,
+      "max_abs_accel_mps2": 1.89,
+      "event_count": 20,
+      "events": [
+        {
+          "frame": 3972,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.49,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3973,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.46,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3974,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.43,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3975,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3976,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.38,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3977,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.36,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3978,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.36,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3979,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.38,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3980,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.46,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 3981,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 51,
+          "value": 0.74,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4001,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 53,
+          "value": 1.18,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4002,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 53,
+          "value": 1.29,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4003,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 53,
+          "value": 1.46,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4029,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.43,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4030,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4031,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4032,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.42,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4033,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.47,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4034,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.63,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4035,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-00-02",
+      "status": "fail",
+      "recording_id": 0,
+      "frame_range": [
+        449,
+        574
+      ],
+      "ego_track_id": 7,
+      "participant_count": 8,
+      "min_distance_m": 3.8,
+      "min_ttc_s": 0.76,
+      "max_speed_mps": 14.03,
+      "max_abs_accel_mps2": 1.4,
+      "event_count": 26,
+      "events": [
+        {
+          "frame": 468,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.3,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 469,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.26,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 470,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.23,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 471,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.19,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 472,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.16,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 473,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.12,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 474,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.09,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 475,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.05,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 476,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.02,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 477,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.99,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 478,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.96,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 479,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.93,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 480,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.9,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 481,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.87,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 482,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.84,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 483,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.82,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 484,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.8,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 485,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.78,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 486,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.77,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 487,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.76,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 488,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.77,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 489,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.78,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 490,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.82,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 491,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 0.88,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 492,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.0,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 493,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 7,
+          "other_track_id": 3,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-00-03",
+      "status": "fail",
+      "recording_id": 0,
+      "frame_range": [
+        3996,
+        4121
+      ],
+      "ego_track_id": 56,
+      "participant_count": 8,
+      "min_distance_m": 5.68,
+      "min_ttc_s": 0.41,
+      "max_speed_mps": 12.9,
+      "max_abs_accel_mps2": 2.59,
+      "event_count": 20,
+      "events": [
+        {
+          "frame": 4001,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 53,
+          "value": 1.18,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4002,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 53,
+          "value": 1.29,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4003,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 53,
+          "value": 1.46,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4029,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.43,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4030,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4031,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4032,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.42,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4033,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.47,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4034,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 0.63,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4035,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 55,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4089,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.53,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4090,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.51,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4091,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.49,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4092,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.47,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4093,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.47,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4094,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.47,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4095,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.5,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4096,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.57,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4097,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 0.75,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 4098,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 56,
+          "other_track_id": 59,
+          "value": 1.29,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-01-01",
+      "status": "fail",
+      "recording_id": 1,
+      "frame_range": [
+        25137,
+        25262
+      ],
+      "ego_track_id": 375,
+      "participant_count": 8,
+      "min_distance_m": 3.17,
+      "min_ttc_s": 0.33,
+      "max_speed_mps": 14.63,
+      "max_abs_accel_mps2": 2.8,
+      "event_count": 22,
+      "events": [
+        {
+          "frame": 25163,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 373,
+          "value": 0.38,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25164,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 373,
+          "value": 0.36,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25165,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 373,
+          "value": 0.34,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25166,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 373,
+          "value": 0.33,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25167,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 373,
+          "value": 0.33,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25168,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 373,
+          "value": 0.39,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25169,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 373,
+          "value": 0.58,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25239,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.49,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25240,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.44,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25241,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25242,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.36,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25243,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.32,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25244,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.29,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25245,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.26,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25246,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.24,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25247,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.23,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25248,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25249,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25250,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.24,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25251,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.28,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25252,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.35,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25253,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.45,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-01-02",
+      "status": "fail",
+      "recording_id": 1,
+      "frame_range": [
+        15912,
+        16037
+      ],
+      "ego_track_id": 234,
+      "participant_count": 8,
+      "min_distance_m": 3.89,
+      "min_ttc_s": 0.53,
+      "max_speed_mps": 15.9,
+      "max_abs_accel_mps2": 2.49,
+      "event_count": 76,
+      "events": [
+        {
+          "frame": 15913,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.35,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15914,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.42,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15915,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.49,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15916,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.56,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15917,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.62,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15918,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.67,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15919,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.72,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15920,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.77,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15921,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.8,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15922,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.83,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15923,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.86,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15924,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.87,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15925,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.88,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15926,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.89,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15927,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.9,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15928,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.89,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15929,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.89,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15930,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.88,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15931,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.87,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15932,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.86,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15933,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.84,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15934,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.82,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15935,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.8,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15936,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.77,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15937,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.74,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15938,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.71,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15939,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.68,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15940,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.64,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15941,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.6,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15942,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.56,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15943,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.52,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15944,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.47,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15945,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.43,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15946,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.38,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15947,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.33,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15948,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": null,
+          "value": 15.29,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15959,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 0.55,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15960,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 0.55,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15961,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 0.55,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15962,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 0.56,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15963,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 0.6,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15964,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 0.69,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15965,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 0.88,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15966,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": 203,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15980,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.55,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15981,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.54,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15982,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.53,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15983,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.53,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15984,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.55,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15985,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.59,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15986,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.68,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15987,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 233,
+          "value": 0.91,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16009,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 1.08,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16010,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 1.06,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16011,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 1.03,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16012,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 1.01,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16013,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.99,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16014,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.96,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16015,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.94,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16016,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.92,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16017,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.9,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16018,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.88,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16019,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.86,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16020,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.84,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16021,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.83,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16022,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.82,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16023,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.81,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16024,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.8,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16025,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.8,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16026,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.81,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16027,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.82,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16028,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.85,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16029,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.9,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16030,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 0.97,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16031,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 1.07,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 16032,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 234,
+          "other_track_id": 219,
+          "value": 1.25,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-01-03",
+      "status": "fail",
+      "recording_id": 1,
+      "frame_range": [
+        25197,
+        25322
+      ],
+      "ego_track_id": 375,
+      "participant_count": 8,
+      "min_distance_m": 3.17,
+      "min_ttc_s": 0.92,
+      "max_speed_mps": 13.75,
+      "max_abs_accel_mps2": 2.81,
+      "event_count": 47,
+      "events": [
+        {
+          "frame": 25239,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.49,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25240,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.44,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25241,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25242,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.36,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25243,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.32,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25244,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.29,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25245,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.26,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25246,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.24,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25247,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.23,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25248,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25249,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25250,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.24,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25251,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.28,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25252,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.35,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25253,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 376,
+          "value": 1.45,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25295,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.44,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25296,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.39,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25297,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.35,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25298,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.31,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25299,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.27,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25300,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.23,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25301,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.19,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25302,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.16,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25303,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.12,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25304,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.09,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25305,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.06,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25306,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.03,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25307,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.01,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25308,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.98,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25309,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.96,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25310,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.95,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25311,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.93,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25312,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.93,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25313,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.94,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25314,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.95,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25315,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 0.99,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25315,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 0.92,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25316,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.05,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25316,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 0.93,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25317,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.15,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25317,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 0.94,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25318,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 377,
+          "value": 1.31,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25318,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 0.97,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25319,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 1.02,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25320,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 1.09,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25321,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 1.21,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 25322,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 375,
+          "other_track_id": 378,
+          "value": 1.38,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-02-01",
+      "status": "fail",
+      "recording_id": 2,
+      "frame_range": [
+        330,
+        455
+      ],
+      "ego_track_id": 12,
+      "participant_count": 8,
+      "min_distance_m": 3.42,
+      "min_ttc_s": 0.37,
+      "max_speed_mps": 19.94,
+      "max_abs_accel_mps2": 5.97,
+      "event_count": 182,
+      "events": [
+        {
+          "frame": 330,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.97,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 330,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.61,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 330,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 6,
+          "value": 0.42,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 330,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 7,
+          "value": 1.01,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 331,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.07,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 331,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.58,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 331,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 6,
+          "value": 0.39,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 332,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.17,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 332,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.54,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 332,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 6,
+          "value": 0.38,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 333,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.27,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 333,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.5,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 333,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 6,
+          "value": 0.37,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 334,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.36,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 334,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.47,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 334,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 6,
+          "value": 0.38,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 335,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.44,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 335,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.44,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 335,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 6,
+          "value": 0.44,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 336,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.52,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 336,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 336,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 6,
+          "value": 0.65,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 337,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.59,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 337,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.39,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 338,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.66,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 338,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.37,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 339,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.72,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 339,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.37,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 340,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.77,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 340,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.39,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 341,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.81,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 341,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.46,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 342,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.84,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 342,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 12,
+          "other_track_id": 5,
+          "value": 0.72,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 343,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.87,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 344,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.89,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 345,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.91,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 346,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.92,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 347,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.93,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 348,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.94,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 349,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.94,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 350,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.94,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 351,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.94,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 352,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.93,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 353,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.92,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 354,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.91,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 355,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.9,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 356,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.89,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 357,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.88,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 358,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.87,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 359,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.86,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 360,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.84,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 361,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.83,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 362,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.81,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 363,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.8,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 364,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.78,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 365,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.77,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 366,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.75,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 367,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.74,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 368,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.72,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 369,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.71,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 370,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.7,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 371,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.68,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 372,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.67,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 373,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.66,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 374,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.65,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 375,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.63,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 376,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.62,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 377,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.6,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 378,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.59,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 379,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.58,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 380,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.56,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 381,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.55,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 382,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.53,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 383,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.52,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 384,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.51,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 385,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.5,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 386,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.49,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 387,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.48,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 388,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.47,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 389,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.47,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 390,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.46,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 391,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.45,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 392,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.45,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 393,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.44,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 394,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.44,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 395,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.43,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 396,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.42,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 397,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.41,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 398,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.4,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 399,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.38,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 400,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.36,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 401,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.34,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 402,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.31,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 403,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.28,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 404,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.23,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 405,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.19,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 406,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.13,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 407,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 19.06,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 408,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.99,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 409,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.9,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 410,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.8,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 411,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.69,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 412,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.57,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 413,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.44,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 414,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.3,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 414,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 3.65,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 415,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 18.15,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 415,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 3.87,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 416,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 17.98,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 416,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 4.08,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 417,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 17.81,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 417,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 4.28,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 418,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 17.63,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 418,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 4.47,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 419,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 17.44,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 419,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 4.65,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 420,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 17.25,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 420,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 4.82,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 421,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 17.04,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 421,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 4.97,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 422,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 16.84,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 422,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.12,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 423,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 16.62,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 423,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.25,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 424,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 16.41,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 424,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.37,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 425,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 16.18,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 425,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.48,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 426,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 15.96,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 426,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.57,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 427,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 15.73,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 427,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.66,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 428,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 15.5,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 428,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.73,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 429,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.79,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 430,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.85,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 431,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.89,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 432,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.92,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 433,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.95,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 434,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.97,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 435,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.97,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 436,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.97,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 436,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 437,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.96,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 437,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 438,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.94,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 438,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 439,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.91,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 439,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 440,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.87,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 440,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 441,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.83,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 441,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 442,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.78,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 442,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 443,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.73,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 443,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 444,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.67,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 444,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 445,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.6,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 445,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 446,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.54,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 446,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 447,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.47,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 447,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.4,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 448,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.4,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 448,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 449,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.33,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 449,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.41,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 450,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.26,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 450,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.42,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 451,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.19,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 451,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.42,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 452,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.12,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 452,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.43,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 453,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.06,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 453,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.44,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 454,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 5.0,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 454,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.45,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 455,
+          "event_type": "harsh_acceleration",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": null,
+          "value": 4.94,
+          "threshold": 3.5,
+          "message": "Longitudinal/lateral acceleration spike detected."
+        },
+        {
+          "frame": 455,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 12,
+          "other_track_id": 9,
+          "value": 1.46,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-02-02",
+      "status": "fail",
+      "recording_id": 2,
+      "frame_range": [
+        9471,
+        9596
+      ],
+      "ego_track_id": 177,
+      "participant_count": 8,
+      "min_distance_m": 3.14,
+      "min_ttc_s": 0.62,
+      "max_speed_mps": 14.55,
+      "max_abs_accel_mps2": 1.63,
+      "event_count": 28,
+      "events": [
+        {
+          "frame": 9471,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.25,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9472,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.22,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9473,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.19,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9474,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.16,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9475,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.13,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9476,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.1,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9477,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.07,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9478,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.05,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9479,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.02,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9480,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.0,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9481,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.98,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9482,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.97,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9483,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.95,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9484,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.94,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9485,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.94,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9486,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.94,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9487,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.95,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9488,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 0.97,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9489,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.0,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9490,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.06,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9491,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.15,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9492,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 181,
+          "value": 1.29,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9546,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 182,
+          "value": 0.62,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9547,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 182,
+          "value": 0.64,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9548,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 182,
+          "value": 0.68,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9549,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 182,
+          "value": 0.76,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9550,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 177,
+          "other_track_id": 182,
+          "value": 0.93,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 9551,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 177,
+          "other_track_id": 182,
+          "value": 1.31,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        }
+      ]
+    },
+    {
+      "scenario_id": "IND-02-03",
+      "status": "fail",
+      "recording_id": 2,
+      "frame_range": [
+        15108,
+        15233
+      ],
+      "ego_track_id": 262,
+      "participant_count": 8,
+      "min_distance_m": 4.02,
+      "min_ttc_s": 0.77,
+      "max_speed_mps": 15.38,
+      "max_abs_accel_mps2": 1.85,
+      "event_count": 22,
+      "events": [
+        {
+          "frame": 15108,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 1.1,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15109,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 1.06,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15110,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 1.02,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15111,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.99,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15112,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.95,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15113,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.92,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15114,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.89,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15115,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.86,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15116,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.83,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15117,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.81,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15118,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.79,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15119,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.77,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15120,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.77,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15121,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.77,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15122,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.78,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15123,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.8,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15124,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.86,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15125,
+          "event_type": "low_ttc",
+          "severity": "high",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 0.95,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15126,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 1.11,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15127,
+          "event_type": "low_ttc",
+          "severity": "medium",
+          "ego_track_id": 262,
+          "other_track_id": 268,
+          "value": 1.43,
+          "threshold": 1.5,
+          "message": "Time-to-collision is below safety threshold."
+        },
+        {
+          "frame": 15232,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 262,
+          "other_track_id": null,
+          "value": 15.33,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        },
+        {
+          "frame": 15233,
+          "event_type": "speeding",
+          "severity": "medium",
+          "ego_track_id": 262,
+          "other_track_id": null,
+          "value": 15.38,
+          "threshold": 15.28,
+          "message": "Ego speed exceeds regression threshold."
+        }
+      ]
+    }
+  ]
+}

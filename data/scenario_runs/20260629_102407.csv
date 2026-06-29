@@ -1,0 +1,10 @@
+scenario_id,status,recording_id,start_frame,end_frame,ego_track_id,participant_count,min_distance_m,min_ttc_s,max_speed_mps,max_abs_accel_mps2,event_count
+IND-00-01,fail,0,60,185,4,8,4.86,0.86,0.0,0.0,4
+IND-00-02,pass,0,60,185,5,8,4.86,6.81,0.0,0.0,0
+IND-00-03,pass,0,21179,21304,325,8,9.03,4.67,3.14,1.25,0
+IND-01-01,pass,1,60,185,4,8,4.66,2.9,0.0,0.0,0
+IND-01-02,pass,1,60,185,5,8,4.66,3.13,0.0,0.0,0
+IND-01-03,pass,1,60,185,6,8,5.2,3.4,0.0,0.0,0
+IND-02-01,fail,2,60,185,5,8,4.26,0.5,0.0,0.0,16
+IND-02-02,fail,2,60,185,6,8,4.19,0.51,0.0,0.0,9
+IND-02-03,fail,2,60,185,7,8,3.82,0.98,0.0,0.0,1

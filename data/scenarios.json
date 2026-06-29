@@ -1,0 +1,218 @@
+[
+  {
+    "scenario_id": "IND-00-01",
+    "name": "recording 00 / ego 56",
+    "recording_id": 0,
+    "start_frame": 3936,
+    "end_frame": 4061,
+    "ego_track_id": 56,
+    "participant_track_ids": [
+      4,
+      5,
+      53,
+      54,
+      55,
+      52,
+      57,
+      51
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-00-02",
+    "name": "recording 00 / ego 7",
+    "recording_id": 0,
+    "start_frame": 449,
+    "end_frame": 574,
+    "ego_track_id": 7,
+    "participant_track_ids": [
+      3,
+      4,
+      5,
+      1,
+      11,
+      10,
+      6,
+      12
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-00-03",
+    "name": "recording 00 / ego 56",
+    "recording_id": 0,
+    "start_frame": 3996,
+    "end_frame": 4121,
+    "ego_track_id": 56,
+    "participant_track_ids": [
+      4,
+      5,
+      53,
+      54,
+      58,
+      59,
+      55,
+      57
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-01-01",
+    "name": "recording 01 / ego 375",
+    "recording_id": 1,
+    "start_frame": 25137,
+    "end_frame": 25262,
+    "ego_track_id": 375,
+    "participant_track_ids": [
+      4,
+      5,
+      6,
+      374,
+      376,
+      377,
+      373,
+      378
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-01-02",
+    "name": "recording 01 / ego 234",
+    "recording_id": 1,
+    "start_frame": 15912,
+    "end_frame": 16037,
+    "ego_track_id": 234,
+    "participant_track_ids": [
+      4,
+      5,
+      6,
+      217,
+      219,
+      232,
+      233,
+      203
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-01-03",
+    "name": "recording 01 / ego 375",
+    "recording_id": 1,
+    "start_frame": 25197,
+    "end_frame": 25322,
+    "ego_track_id": 375,
+    "participant_track_ids": [
+      4,
+      5,
+      6,
+      376,
+      377,
+      378,
+      374,
+      379
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-02-01",
+    "name": "recording 02 / ego 12",
+    "recording_id": 2,
+    "start_frame": 330,
+    "end_frame": 455,
+    "ego_track_id": 12,
+    "participant_track_ids": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      13,
+      14
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-02-02",
+    "name": "recording 02 / ego 177",
+    "recording_id": 2,
+    "start_frame": 9471,
+    "end_frame": 9596,
+    "ego_track_id": 177,
+    "participant_track_ids": [
+      5,
+      6,
+      7,
+      8,
+      164,
+      175,
+      181,
+      182
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  },
+  {
+    "scenario_id": "IND-02-03",
+    "name": "recording 02 / ego 262",
+    "recording_id": 2,
+    "start_frame": 15108,
+    "end_frame": 15233,
+    "ego_track_id": 262,
+    "participant_track_ids": [
+      5,
+      6,
+      7,
+      8,
+      268,
+      272,
+      260,
+      273
+    ],
+    "tags": [
+      "intersection",
+      "trajectory-replay",
+      "vru-mixed"
+    ],
+    "description": "Auto-mined regression scenario from inD naturalistic intersection trajectories."
+  }
+]
